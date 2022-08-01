@@ -29,6 +29,7 @@
 | Col Name | Data Type | Details |
 |---|---|---|
 | id | integer | not null, pk |
+| reservation_id | integer | not null, foreign key|
 | prod1 | string | not null, unique |
 | price1 | integer | not null |
 | quant1 | text | nullable |
