@@ -1,4 +1,5 @@
 #db schema
+![Uploading database.PNG…]()
 
 ## `users`
 | Col Name | Data Type | Details |
@@ -32,43 +33,43 @@
 | reservation_id | integer | not null, foreign key|
 | prod1 | string | not null, unique |
 | price1 | integer | not null |
-| quant1 | text | nullable |
+| quant1 | integer | nullable |
 | image1 | text | nullable |
 | prod2 | string | not null, unique |
 | price2 | integer | not null |
-| quant2 | text | nullable |
+| quant2 | integer | nullable |
 | image2 | text | nullable |
 | prod3 | string | not null, unique |
 | price3 | integer | not null |
-| quant3 | text | nullable |
+| quant3 | integer | nullable |
 | image3 | text | nullable |
 | prod4 | string | not null, unique |
 | price4 | integer | not null |
-| quant4 | text | nullable |
+| quant4 | integer | nullable |
 | image4 | text | nullable |
 | prod5 | string | not null, unique |
 | price5 | integer | not null |
-| quant5 | text | nullable |
+| quant5 | integer | nullable |
 | image5 | text | nullable |
 | prod6 | string | not null, unique |
 | price6 | integer | not null |
-| quant6 | text | nullable |
+| quant6 | integer | nullable |
 | image6 | text | nullable |
 | prod7| string | not null, unique |
 | price7 | integer | not null |
-| quant7 | text | nullable |
+| quant7 | integer | nullable |
 | image7 | text | nullable |
 | prod8 | string | not null, unique |
 | price8 | integer | not null |
-| quant8 | text | nullable |
+| quant8 | integer | nullable |
 | image8 | text | nullable |
 | prod9 | string | not null, unique |
 | price9 | integer | not null |
-| quant9 | text | nullable |
+| quant9 | integer | nullable |
 | image9 | text | nullable |
 | prod10 | string | not null, unique |
 | price10 | integer | not null |
-| quant10 | text | nullable |
+| quant10 | integer | nullable |
 | image10 | text | nullable |
 
 
