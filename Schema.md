@@ -1,5 +1,4 @@
-#db schema
-![Uploading database.PNG…]()
+![database](https://user-images.githubusercontent.com/95183136/182262571-6696b294-4bf0-49ef-af06-147dcfa96653.PNG)
 
 ## `users`
 | Col Name | Data Type | Details |
