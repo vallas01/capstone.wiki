@@ -4,13 +4,13 @@
 | Col Name | Data Type | Details |
 |---|---|---|
 | id | integer | not null, pk |
-| username | string | not null, unique |
+| first_name | string | not null|
+| last_name | string | not null|
 | email | string | not null, unique |
 | password | string | not null |
 | avatar | text | nullable |
 | phone | integer | not null |
-| created_at | timestamp | not null |
-| updated_at | timestamp | not null |
+
 
 ## `reservations`
 | Col Name | Data Type | Details |
@@ -22,8 +22,6 @@
 | package | integer| nullable |
 | total| integer| nullable |
 | order_id | integer | not null |
-| created_at | timestamp | not null |
-| updated_at | timestamp | not null |
 * `user_id` references `users` table
 * `order_id` references `orders` table
 
@@ -71,8 +69,7 @@
 | price10 | integer | not null |
 | quant10 | text | nullable |
 | image10 | text | nullable |
-| created_at | timestamp | not null |
-| updated_at | timestamp | not null |
+
 
 ## `reviews`
 | Col Name | Data Type | Details |
@@ -81,7 +78,5 @@
 | user_id | integer | not null, foreign key|
 | text | text | not null |
 | rating | integer | not null |
-| created_at | timestamp | not null |
-| updated_at | timestamp | not null |
 * `user_id` references `users` table
 
