@@ -9,7 +9,7 @@
 | email | string | not null, unique |
 | password | string | not null |
 | avatar | text | nullable |
-| phone | integer | not null |
+| phone | integer | not null, unique |
 
 
 ## `reservations`
@@ -17,7 +17,7 @@
 |---|---|---|
 | id | integer | not null, pk |
 | user_id | integer | not null, foreign key|
-| date | string | not null, unique |
+| date | string | not null |
 | location | string | not null |
 | package | integer| nullable |
 | total| integer| nullable |
