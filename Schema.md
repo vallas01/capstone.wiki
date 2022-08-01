@@ -12,7 +12,7 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
-## `reservation`
+## `reservations`
 | Col Name | Data Type | Details |
 |---|---|---|
 | id | integer | not null, pk |
@@ -24,8 +24,10 @@
 | order_id | integer | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+* `user_id` references `users` table
+* `order_id` references `orders` table
 
-## `order`
+## `orders`
 | Col Name | Data Type | Details |
 |---|---|---|
 | id | integer | not null, pk |
@@ -71,3 +73,15 @@
 | image10 | text | nullable |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
+## `reviews`
+| Col Name | Data Type | Details |
+|---|---|---|
+| id | integer | not null, pk |
+| user_id | integer | not null, foreign key|
+| text | text | not null |
+| rating | integer | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+* `user_id` references `users` table
+
