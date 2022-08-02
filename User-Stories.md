@@ -5,6 +5,7 @@
 * U: As a current user, I want to be able to change my avatar and phone number.
 
 #Reservation
+
 As the current logged-in user...
 
 * C: I want to be able to create a reservation for a specific location and select a reservation package.
@@ -13,6 +14,7 @@ As the current logged-in user...
 * D: I want to be able to delete my reservation.
 
 #Review
+
 Before logging in...
 * R: I want to see all the reviews on the home page
 
@@ -23,4 +25,6 @@ As the current logged-in user...
 * U: I want to be able to update my reviews from my account page.
 * D: I want to be able to delete my reviews from my account page.
 
-FUTURE CRUD FEATURE
+#FUTURE CRUD FEATURE
+
+I want to be able to place an order for a cooler of drinks based on my selection and desired quantity.
