@@ -1,10 +1,10 @@
-# Users
+## Users
 
 * C: As a new user, I'd like to be able to sign up for an account so that I can make a reservation and leave a review.
 * R: As a current user, I want to be able to see my user details.
 * U: As a current user, I want to be able to change my avatar and phone number.
 
-#Reservation
+## Reservation
 
 As the current logged-in user...
 
@@ -13,7 +13,7 @@ As the current logged-in user...
 * U: I want to be able to update the reservation by either changing the date or the package reserved.
 * D: I want to be able to delete my reservation.
 
-#Review
+## Review
 
 Before logging in...
 * R: I want to see all the reviews on the home page
@@ -25,6 +25,6 @@ As the current logged-in user...
 * U: I want to be able to update my reviews from my account page.
 * D: I want to be able to delete my reviews from my account page.
 
-#FUTURE CRUD FEATURE
+## FUTURE CRUD FEATURE
 
 I want to be able to place an order for a cooler of drinks based on my selection and desired quantity.
