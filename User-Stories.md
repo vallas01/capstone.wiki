@@ -4,7 +4,7 @@
 * R: As a current user, I want to be able to see my user details.
 * U: As a current user, I want to be able to change my avatar and phone number.
 
-## Reservation
+## Reservations
 
 As the current logged-in user...
 
@@ -13,7 +13,7 @@ As the current logged-in user...
 * U: I want to be able to update the reservation by either changing the date or the package reserved.
 * D: I want to be able to delete my reservation.
 
-## Review
+## Reviews
 
 Before logging in...
 * R: I want to see all the reviews on the home page
